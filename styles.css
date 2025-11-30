@@ -1,0 +1,88 @@
+/* General styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #f4f4f4;
+}
+
+/* Header */
+header {
+    background: #1f3e72;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Hero section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #e0e8f5;
+}
+
+.hero .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #1f3e72;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+/* About section */
+.about {
+    padding: 40px 20px;
+    background: white;
+    text-align: center;
+}
+
+/* Services section */
+.services-section {
+    padding: 40px 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 8px;
+    max-width: 700px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.service-card h3 {
+    margin-top: 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1f3e72;
+    color: white;
+    margin-top: 30px;
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consultancy Firm - Services</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #1f3e72;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a.active,
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Enhanced Services Section */
+        .services-section {
+            padding: 60px 20px;
+            background: #f8fafc;
+            text-align: center;
+        }
+
+        .services-section h2 {
+            font-size: 2.4rem;
+            margin-bottom: 30px;
+            color: #1f3e72;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            text-align: left;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .service-card h3 {
+            margin-top: 0;
+            color: #1f3e72;
+            font-size: 1.5rem;
+        }
+
+        .service-card p {
+            line-height: 1.6;
+            color: #444;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1f3e72;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Our Services</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+    </ul>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="services-section">
+        <h2>What We Offer</h2>
+
+        <div class="service-grid">
+            <div class="service-card" id="strategy">
+                <h3>Business Strategy</h3>
+                <p>Comprehensive strategic planning to help your business grow, adapt, and thrive.</p>
+            </div>
+
+            <div class="service-card" id="digital">
+                <h3>Digital Transformation</h3>
+                <p>Modern digital solutions that streamline operations and enhance customer experience.</p>
+            </div>
+
+            <div class="service-card" id="operations">
+                <h3>Operational Optimization</h3>
+                <p>Improve efficiency, reduce costs, and increase productivity with seamless process improvement.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Strategic Edge Consultancy. All rights reserved.</p>
+    </footer>
+</body>
+</html>
